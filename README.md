@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/bimaadijaya007/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/bimaadijaya007/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine for English draughts in 4,064 bytes of Python,
+A checkers engine for English draughts in 4,089 bytes of Python,
 built for make.fun's "The strongest checkers engine in 4 KB of
 Python" bounty
 ([the bounty on make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201)).
